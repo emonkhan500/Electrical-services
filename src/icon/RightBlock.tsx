@@ -1,0 +1,15 @@
+const RightBlock = () => {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      width="5"
+      height="10"
+      viewBox="0 0 5 10"
+      fill="none"
+    >
+      <path d="M0 10L5 5L0 0L0 10Z" fill="black" />
+    </svg>
+  );
+};
+
+export default RightBlock;

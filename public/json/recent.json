@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "image": "/service/singleworker.png",
+    "author": "Admin",
+    "date": "11 Nov 2025",
+    "title": "Research & Analytics",
+    "description": "Advanced tools modern construction techniques we ensure accuracy, speed, and efficiency for every project size. We communicate clearly, understand your needs.",
+    "buttonText": "Read More"
+  },
+  {
+    "id": 2,
+    "image": "/service/doubleworker.png",
+    "author": "Admin",
+    "date": "11 Nov 2025",
+    "title": "Research & Analytics",
+    "description": "Advanced tools modern construction techniques we ensure accuracy, speed, and efficiency for every project size. We communicate clearly, understand your needs.",
+    "buttonText": "Read More"
+  },
+  {
+    "id": 3,
+    "image": "/service/tripleworker.png",
+    "author": "Admin",
+    "date": "11 Nov 2025",
+    "title": "Research & Analytics",
+    "description": "Advanced tools modern construction techniques we ensure accuracy, speed, and efficiency for every project size. We communicate clearly, understand your needs.",
+    "buttonText": "Read More"
+  },
+  {
+    "id": 4,
+    "image": "/service/singleworker.png",
+    "author": "Admin",
+    "date": "11 Nov 2025",
+    "title": "Research & Analytics",
+    "description": "Advanced tools modern construction techniques we ensure accuracy, speed, and efficiency for every project size. We communicate clearly, understand your needs.",
+    "buttonText": "Read More"
+  },
+  {
+    "id": 5,
+    "image": "/service/tripleworker.png",
+    "author": "Admin",
+    "date": "11 Nov 2025",
+    "title": "Research & Analytics",
+    "description": "Advanced tools modern construction techniques we ensure accuracy, speed, and efficiency for every project size. We communicate clearly, understand your needs.",
+    "buttonText": "Read More"
+  },
+  {
+    "id": 6,
+    "image": "/service/singleworker.png",
+    "author": "Admin",
+    "date": "11 Nov 2025",
+    "title": "Research & Analytics",
+    "description": "Advanced tools modern construction techniques we ensure accuracy, speed, and efficiency for every project size. We communicate clearly, understand your needs.",
+    "buttonText": "Read More"
+  }
+]

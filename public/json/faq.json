@@ -1,0 +1,32 @@
+[
+  {
+    "id": "q1",
+    "question": "Excellent service and great professionalism?",
+    "answer": "The quality of the work exceeded my expectations. Every detail was handled with care, and the delivery was on time."
+  },
+  {
+    "id": "q2",
+    "question": "Could you please share your full project requirements?",
+    "answer": "We understand the importance of clear project requirements. Please provide detailed specifications, timelines, budget constraints, and any specific deliverables you expect from us."
+  },
+  {
+    "id": "q3",
+    "question": "Do you have any reference designs or samples you like?",
+    "answer": "At APIXs, we understand that construction is not just about building structures — it is about building trust, creating possibilities, and shaping the future. We maintain open communication with clients, listening closely to their vision, preferences, and goals. This collaborative approach helps us deliver customized solutions tailored to individual needs, budgets, and timelines. Our dedication to customer satisfaction is one of the biggest reasons clients repeatedly choose APIXs for their long-term construction needs."
+  },
+  {
+    "id": "q4",
+    "question": "What is your preferred color style or theme?",
+    "answer": "Environmental responsibility is another key pillar of APIXs. We promote eco-friendly construction methods, energy-efficient solutions."
+  },
+  {
+    "id": "q5",
+    "question": "Could you please share your full project requirements?",
+    "answer": "We understand the importance of clear project requirements. Please provide detailed specifications, timelines, budget constraints, and any specific deliverables you expect from us."
+  },
+  {
+    "id": "q6",
+    "question": "Who is your target audience for this project?",
+    "answer": "Yes, we'd love to see any reference designs, samples, or inspiration you have. This helps us align our approach with your vision and preferences."
+  }
+]

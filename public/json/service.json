@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Research & Analytics",
+    "description": "Advanced tools modern construction techniques we ensure accuracy, speed, and efficiency for every project size.",
+    "imageSrc": "/service/tripleworker.png"
+  },
+  {
+    "id": 2,
+    "title": "Program Management",
+    "description": "Advanced tools modern construction techniques we ensure accuracy, speed, and efficiency for every project size.",
+    "imageSrc": "/service/doubleworker.png"
+  },
+  {
+    "id": 3,
+    "title": "Health & Safety",
+    "description": "Advanced tools modern construction techniques we ensure accuracy, speed, and efficiency for every project size.",
+    "imageSrc": "/service/singleworker.png"
+  },
+  {
+    "id": 4,
+    "title": "Industry Training",
+    "description": "Advanced tools modern construction techniques we ensure accuracy, speed, and efficiency for every project size.",
+    "imageSrc": "/service/worker1.png"
+  },
+  {
+    "id": 5,
+    "title": "Digital Enterprise",
+    "description": "Advanced tools modern construction techniques we ensure accuracy, speed, and efficiency for every project size.",
+    "imageSrc": "/service/worker2.png"
+  },
+  {
+    "id": 6,
+    "title": "Engineering & Design",
+    "description": "Advanced tools modern construction techniques we ensure accuracy, speed, and efficiency for every project size.",
+    "imageSrc": "/service/worker3.png"
+  }
+]

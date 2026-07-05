@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "imageSrc": "/service/worker3.png",
+    "title": "Business Work 1",
+    "description": "Advanced tools modern construction techniques we ensure accuracy, speed, and efficiency for every project size. We communicate clearly, understand your needs.",
+    "buttonText": "Read More"
+  },
+  {
+    "id": 2,
+    "imageSrc": "/service/worker2.png",
+    "title": "Corporate Work 1",
+    "description": "Advanced tools modern construction techniques we ensure accuracy, speed, and efficiency for every project size. We communicate clearly, understand your needs.",
+    "buttonText": "Read More"
+  },
+  {
+    "id": 3,
+    "imageSrc": "/service/worker1.png",
+    "title": "Engineering Work 1",
+    "description": "Advanced tools modern construction techniques we ensure accuracy, speed, and efficiency for every project size. We communicate clearly, understand your needs.",
+    "buttonText": "Read More"
+  },
+  {
+    "id": 4,
+    "imageSrc": "/service/singleworker.png",
+    "title": "Engineering Work 2",
+    "description": "Advanced tools modern construction techniques we ensure accuracy, speed, and efficiency for every project size. We communicate clearly, understand your needs.",
+    "buttonText": "Read More"
+  },
+  {
+    "id": 5,
+    "imageSrc": "/service/doubleworker.png",
+    "title": "Corporate Work 2",
+    "description": "Advanced tools modern construction techniques we ensure accuracy, speed, and efficiency for every project size. We communicate clearly, understand your needs.",
+    "buttonText": "Read More"
+  },
+  {
+    "id": 6,
+    "imageSrc": "/service/tripleworker.png",
+    "title": "Consulting Work 1",
+    "description": "Advanced tools modern construction techniques we ensure accuracy, speed, and efficiency for every project size. We communicate clearly, understand your needs.",
+    "buttonText": "Read More"
+  }
+]

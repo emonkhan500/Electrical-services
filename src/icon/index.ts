@@ -1,0 +1,7 @@
+export {default as Admin} from './Admin'
+export {default as RightArrow} from './RightArrow'
+export {default as Down} from './Down'
+export {default as Inbox} from './Inbox'
+export {default as Phone} from './Phone'
+export {default as RightBlock} from './RightBlock'
+export {default as Search} from './Search'
